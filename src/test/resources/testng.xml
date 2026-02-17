@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Learn Automation Suite" verbose="1"
+       parallel="classes"
+       thread-count="2">
+
+  <listeners>
+    <listener class-name="framework.listeners.ExtentTestListener"/>
+  </listeners>
+
+  <test name="UI Tests - OrangeHRM">
+    <classes>
+      <class name="tests.LoginTest"/>
+      <class name="tests.MyInfoTest"/>
+      <class name="tests.PIMTest"/>
+    </classes>
+  </test>
+
+  <test name="API Tests - JSONPlaceholder">
+    <classes>
+      <class name="tests.ApiTests"/>
+    </classes>
+  </test>
+
+</suite>
